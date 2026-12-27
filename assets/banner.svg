@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1023"/><stop offset="1" stop-color="#1B1145"/></linearGradient>
+  <linearGradient id="ac"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <radialGradient id="gl"><stop offset="0" stop-color="#7C3AED" stop-opacity=".55"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <rect width="1200" height="360" rx="20" fill="url(#bg)"/><circle cx="1010" cy="120" r="240" fill="url(#gl)"/>
+  <rect x="64" y="46" width="266" height="34" rx="17" fill="#0F3B38" stroke="#34D399"/><circle cx="86" cy="63" r="5" fill="#34D399"/>
+  <text x="101" y="68" font-size="14" font-weight="700" fill="#6EE7B7">OPEN TO OPPORTUNITIES</text>
+  <text x="60" y="154" font-size="68" font-weight="800" fill="#FFFFFF">Md Sujon Mia</text>
+  <text x="64" y="202" font-size="30" font-weight="700" fill="url(#ac)">Full Stack Software Engineer</text>
+  <text x="64" y="240" font-size="18" fill="#B8C0D9">I build SaaS, ERP and business web apps, from database design to deployment.</text>
+  <g fill="#241C55" stroke="#6D5BB5"><rect x="64" y="282" width="96" height="36" rx="10"/><rect x="172" y="282" width="84" height="36" rx="10"/><rect x="268" y="282" width="122" height="36" rx="10"/><rect x="402" y="282" width="92" height="36" rx="10"/><rect x="506" y="282" width="96" height="36" rx="10"/><rect x="614" y="282" width="126" height="36" rx="10"/><rect x="752" y="282" width="90" height="36" rx="10"/><rect x="854" y="282" width="112" height="36" rx="10"/></g>
+  <g font-size="15" font-weight="600" fill="#E5E9F5" text-anchor="middle"><text x="112" y="305">Next.js</text><text x="214" y="305">React</text><text x="329" y="305">TypeScript</text><text x="448" y="305">NestJS</text><text x="554" y="305">Node.js</text><text x="677" y="305">PostgreSQL</text><text x="797" y="305">Prisma</text><text x="910" y="305">MongoDB</text></g>
+  <rect y="354" width="1200" height="6" fill="url(#ac)"/>
+</svg>
